@@ -1,0 +1,5 @@
+{
+  "name": "S.C.P. Directory: 120 Optimise Speed, Security and Maintainability",
+  "description": "A classified terminal for managing and analyzing SCP entities. Powered by Supabase for secure data storage, authentication, and media hosting.",
+  "requestFramePermissions": []
+}
